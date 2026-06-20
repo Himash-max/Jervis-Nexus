@@ -1,0 +1,6 @@
+{
+  "name": "Jervis Nexus",
+  "description": "A premium mobile-first private AI team workspace containing two Gemini-powered engineering & design agents collaborating with the user.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
